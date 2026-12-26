@@ -29,7 +29,7 @@
 
 ## 🌐 Portfolio
 
-👉 https://apurbadutta.lol
+👉 https://apurbadutta.me
 
 ---
 
@@ -88,7 +88,7 @@
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://apurbadutta.lol">
+  <a href="https://apurbadutta.me">
     <img src="https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=google-chrome" />
   </a>
   <a href="https://linkedin.com/in/apurba-dutta-079230240">
